@@ -1,0 +1,9 @@
+======================================
+Questions about the coding of the data
+======================================
+
+The TWOL and the HFST programs use Unicode UTF-8 encoding.  ISO 8858 eight bit codes such as Latin-1 cannot be used with those programs (unless the text happens to be pure seven bit ASCII).  If your data comes from other applications or from earlier projects, it may or may not be coded in Unicode UTF-8.
+
+It is not trivial to see what is the coding of your data because many programs know the coding that is used and they try to display the characters correctly.
+
+See https://github.com/koskenni/beta/wiki/character-coding for more information on finding what coding is used in my data and instructions for converting the coding into Unicode UTF-8.
