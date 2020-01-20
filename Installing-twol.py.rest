@@ -3,7 +3,10 @@ Installing the twol.py compiler
 
 You need a set of software in order to get ``twol.py`` running:
 
-1. **Python 3** system. It might already be available on your computer, if the command `python3` (on the command line prompt) starts a Python interpreter::
+Python
+------
+
+You definitely need a **Python 3** system. It often is already available on your computer.  If the command `python3` (on the command line prompt) starts a Python interpreter, then it is already there::
 
      $ python3
      Python 3.6.8 (default, Oct  7 2019, 12:59:55) 
@@ -11,9 +14,12 @@ You need a set of software in order to get ``twol.py`` running:
      Type "help", "copyright", "credits" or "license" for more information.
      >>> 
 
-   Python 3 is available by default on Linux and some others.  If no Python interpreter starts, you may have to install a Python 3 system on your computer.
+You must check that the version of the Python is at least 3.6 or otherwise you have to upgrade it.  If no Python interpreter starts, you may have to install a Python 3 system on your computer.  For installing or upgrading Python, see instructions in the net (e.g. by searching "installing python 3").  The instructions are different for each platform (Linux, Mac OS, Windows).
 
-2. The **HFST** finite-state transducer tools which are embedded in Python3.  Using the Python3 interpreter, you can see, whether they are already there::
+Other packages you will need
+----------------------------
+
+1. The **HFST** finite-state transducer tools which are embedded in Python3.  Using the Python3 interpreter, you can see, whether they are already there::
     
       >>> import hfst
 
@@ -25,12 +31,23 @@ You need a set of software in order to get ``twol.py`` running:
 
    In the latter case, you must install the HFST software.  Most often, you can just execute on the command line::
 
-      pip3 install hfst
+      pip3 install --user hfst
 
-3. A few other **Python packages**, ``tatsu`` and ``grapheme`` are needed.  You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
+2. A few other **Python packages**, ``tatsu`` and ``grapheme`` are needed.  You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
 
-      pip3 install tatsu
-      pip3 install grapheme
+      pip3 install --user tatsu
+      pip3 install --user grapheme
+
+
+
+Installing ``twol``
+---------------
+
+3. The two-level compiler and some associated programs can then be installed by::
+
+      pip3 install --user twol
+
+The pip3 installer puts the executable 
 
 4. Finally, you need the Python programs which constitute the **TWOL tools**.  The easiest way to do it, is to clone a copy of the full version which in Github.  If your computer has the GIT software installed, you can get a copy of the whole project.  You must first create a directory for GIT projects and go to that.  The following GIT command will fetch all necessary components to a subdirectory ``twol`` which it creates::
 
