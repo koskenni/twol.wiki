@@ -14,12 +14,12 @@ You definitely need a **Python 3** system. It often is already available on your
      Type "help", "copyright", "credits" or "license" for more information.
      >>> 
 
-You must check that the version of the Python is at least 3.6 or otherwise you have to upgrade it.  If no Python interpreter starts, you may have to install a Python 3 system on your computer.  For installing or upgrading Python, see instructions in the net (e.g. by searching "installing python 3").  The instructions are different for each platform (Linux, Mac OS, Windows).
+You must check that the *version of the Python is at least 3.6*.  Otherwise you have to upgrade it.  If no Python interpreter starts, you may have to install a Python 3 system on your computer.  For installing or upgrading Python, see instructions in the net (e.g. by searching "installing python 3").  The instructions are different for each platform (Linux, Mac OS, Windows).
 
 Other packages you will need
 ----------------------------
 
-1. The **HFST** finite-state transducer tools which are embedded in Python3.  Using the Python3 interpreter, you can see, whether they are already there::
+1. The **HFST** finite-state transducer tools which are embedded in Python3.  You can either use ``pip3 list`  command to find out whether HFST is already installed, or you can use the Python3 interpreter::
     
       >>> import hfst
 
@@ -33,6 +33,8 @@ Other packages you will need
 
       pip3 install --user hfst
 
+   Here the option ``--user`` makes the installation to your home directory (i.e. ``.local`` sub-directory in Linux) so that you do not need any privileges.
+
 2. A few other **Python packages**, ``tatsu`` and ``grapheme`` are needed.  You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
 
       pip3 install --user tatsu
@@ -40,16 +42,19 @@ Other packages you will need
 
 
 
-Installing ``twol``
+Installing TWOL
 ---------------
 
 3. The two-level compiler and some associated programs can then be installed by::
 
       pip3 install --user twol
 
-The pip3 installer puts the executable 
+The programs are installed in your home directory (i.e. ``.local`` sub-directory in Linux).
 
-4. Finally, you need the Python programs which constitute the **TWOL tools**.  The easiest way to do it, is to clone a copy of the full version which in Github.  If your computer has the GIT software installed, you can get a copy of the whole project.  You must first create a directory for GIT projects and go to that.  The following GIT command will fetch all necessary components to a subdirectory ``twol`` which it creates::
+Cloning the whole TWOL project
+------------------------------
+
+If you think that you might contribute to the development of the two-level project, you are encouraged to install the whole contents of the ``https://github.com/koskenni/twol`` project by cloning it to your own computer.  You will need the the GIT software installed which is usually the case with Linux and Mac OS).  You must first create a directory for GIT projects and go to that.  The following GIT command will fetch all necessary components to a sub-directory ``twol`` which it creates::
 
       git clone https://github.com/koskenni/twol.git
 
