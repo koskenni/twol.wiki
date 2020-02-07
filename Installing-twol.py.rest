@@ -19,6 +19,8 @@ You must check that the *version of the Python is at least 3.6*.  Otherwise you 
 Other packages you will need
 ----------------------------
 
+Loading the **twol** package normally and automatically installs some other packages it needs (hfst, TatSu and grapheme).  The following instructions are just for the case that the automatic procedure would fail.
+
 1. The **HFST** finite-state transducer tools which are embedded in Python3.  You can either use ``pip3 list``  command to find out whether HFST is already installed, or you can use the Python3 interpreter::
     
       >>> import hfst
@@ -35,9 +37,9 @@ Other packages you will need
 
    Here the option ``--user`` makes the installation to your home directory (i.e. ``.local`` sub-directory in Linux) so that you do not need any privileges.
 
-2. A few other **Python packages**, ``TatSu`` and ``grapheme`` are needed.  You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
+2. A few other **Python packages**, ``TatSu`` and ``grapheme`` are needed.  (Note that the most recent version 5.5.0 of TatSu requires Python version 3.8. and it might not work with twol-comp.  Therefore you should use an earlier version 4.4.0 of TatSU.) You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
 
-      pip3 install --user TatSu
+      pip3 install --user TatSu==4.4.0
       pip3 install --user grapheme
 
 
