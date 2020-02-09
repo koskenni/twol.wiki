@@ -1,7 +1,7 @@
-Installing the twol.py compiler
-===============================
+Installing the twol package
+===========================
 
-You need a set of software in order to get ``twol.py`` running:
+You need a package called ``twol`` and some basic software in order to get ``twol-comp`` and all other twol tools operational on your computer.
 
 Python
 ------
@@ -23,13 +23,13 @@ The two-level compiler and some associated programs can then be installed by::
 
       pip3 install --user twol
 
-The programs are installed in your home directory (i.e. ``.local`` sub-directory in Linux).  The installer also installs, if necessary, the packages that ``twol`` needs, i.e. hfst, orderedset, TatSu, grapheme.  If you meet any problems, see the last section at this page.
+The programs are installed in your home directory (i.e. ``.local`` sub-directory in Linux).  The installer installs, if necessary, also the packages that ``twol`` needs, i.e. hfst, orderedset, TatSu and grapheme.  If you meet any problems, see the last section at this page.
 
 
 Cloning the whole TWOL project
 ------------------------------
 
-If you think that you might contribute to the development of the two-level project, you are encouraged to install the whole contents of the ``https://github.com/koskenni/twol`` project by cloning it to your own computer.  You will need the the GIT software installed which is usually the case with Linux and Mac OS).  You must first create a directory for GIT projects and go to that.  The following GIT command will fetch all necessary components to a sub-directory ``twol`` which it creates::
+If you think that you might contribute to the development of the two-level project, you are encouraged to install the whole contents of the ``https://github.com/koskenni/twol`` project by cloning it to your own computer.  You will need the the GIT software installed which is usually the case with Linux and Mac OS).  You must first create a directory for this and other GIT projects and go to that.  The following GIT command will fetch all necessary components to a sub-directory ``twol`` which it creates::
 
       git clone https://github.com/koskenni/twol.git
 
@@ -39,21 +39,21 @@ Possible problems with other packages twol needs
 
 Loading the **twol** package normally and automatically installs some other packages it needs (hfst, TatSu and grapheme).  The following instructions are just for the case that the automatic procedure would fail.
 
-1. In order to find out whether some of these packages is already installed at your system, you may try the following steps. E.g. for the **HFST** finite-state transducer tools which are embedded in Python3, you can either use ``pip3 list`` command and check whether HFST is mentioned in the list, or you can use the Python3 interpreter::
+1. In order to find out whether some of these packages is already installed at your system, you may try the following steps. E.g. for the **HFST** finite-state transducer tools, you can either use ``pip3 list`` command and check whether ``hfst`` is mentioned in the list of packages already installed on your computet.  You can also use the Python3 interpreter for testing the presence of a package::
     
       >>> import hfst
 
-   If HFST is available, the interpreter just gives a new prompt ``>>>`` but if it is not available, it gives an error message::
+   If the ``hfst`` package is available, the interpreter just gives a new prompt ``>>>`` but if it is not available, it gives an error message::
 
       Traceback (most recent call last):
       File "<stdin>", line 1, in <module>
       ModuleNotFoundError: No module named 'hfst'
 
-   In the latter case, you must install manually the HFST software (or any of the other).  Most often, you can just execute on the command line::
+   In the latter case, you must manually install the HFST software (or any of the other).  Most often, you can install it just by executing on the command line::
 
       pip3 install --user hfst
 
-   Here the option ``--user`` makes the installation to your home directory (i.e. ``.local`` sub-directory in Linux) so that you do not need any privileges.
+   Here the option ``--user`` makes the installation to your home directory (i.e. ``.local`` sub-directory in Linux) so that you do not need any privileges for installing it.
 
 2. Note that the most recent version 5.5.0 of TatSu requires Python version 3.8. and it might not work with ``twol-comp`` on your system.  Therefore you should use an earlier version 4.4.0 of TatSU. You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
 
