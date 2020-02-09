@@ -6,5 +6,5 @@ This wiki is intended to contain *questions and answers and practical advice* ab
 
 This wiki is not the documentation on the methods and using the twol tools.  The methods and programs are documented in another place at Readthedocs: https://pytwolc.readthedocs.io/en/latest/ . Those documents are maintained in the `docs` sub-directory of this project.
 
-* [[Installing twol.py]]
+* [[Installing the twol package]]
 * [[Using UNICODE]]
