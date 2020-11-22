@@ -25,6 +25,13 @@ The two-level compiler and some associated programs can then be installed by::
 
 The programs are installed in your home directory (i.e. ``.local`` sub-directory in Linux).  The installer installs, if necessary, also the packages that ``twol`` needs, i.e. hfst, orderedset, TatSu and grapheme.  If you meet any problems, see the last section at this page.
 
+Upgrading TWOL
+--------------
+
+You might already have installed the TWOL package but a new version of it has been published.  In the address ``https://pypi.org/project/twol/`` you can see what is the latest version of TWOL.  With the command ``pip3 list`` you can see what Python package versions are installed on your computer.  You can replace your old package with newer version by executing::
+
+    pip install --user --upgrade twol
+
 
 Cloning the whole TWOL project
 ------------------------------
