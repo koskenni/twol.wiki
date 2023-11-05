@@ -1,0 +1,19 @@
+
+1. It is assumed that you have a Windows 11 machine with WSL installed and ready, and you are at the Windows Power Shell window and have started Ubuntu (22.04) by entering ``wsl`` in the PS window.
+
+2. You need Python 3 version 3.8 or later.  You may check the version by starting ``python3`` - it prints the version.  If there is no Python3 available or its version is less than 3.8, then you need to install a suitable Python.
+
+3. You need pip2 in order to install Python packages.  You can check its presence by just typing ``pip3``.  If it is not present, then::
+
+  $ sudo apt-get update
+  $ sudo apt install python3-pip
+
+4. Now you should be ready to::
+
+  $ pip3 install --user twol
+
+This command installs twol, hfst, tatsu, and other packages needed to use the new two-level compiler.  The files are installed locally to your (Linux) home directory directory ``.local``.  In order to make the new commands easily accessible, you may need to update your .bashrc file
+
+5. Updating the .bashrc file
+
+In wsl Linux you do not use graphical applications, so use e.g. ``nano`` instead.
