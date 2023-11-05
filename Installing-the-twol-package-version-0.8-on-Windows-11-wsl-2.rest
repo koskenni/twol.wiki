@@ -5,12 +5,12 @@
 
 3. You need pip3 in order to install Python packages.  You can check its presence by just typing ``pip3``.  If it is not present, then do::
 
-  $ sudo apt-get update
-  $ sudo apt install python3-pip
+    $ sudo apt-get update
+    $ sudo apt install python3-pip
 
 4. Now you should be ready to::
 
-  $ pip3 install --user twol
+    $ pip3 install --user twol
 
 This command installs twol, hfst, tatsu, and other packages needed to use the new two-level compiler.  The files are installed locally to your (Linux) home directory directory ``.local``.  In order to make the new commands easily accessible, you may need to update your ``.bashrc`` file.
 
@@ -18,6 +18,6 @@ This command installs twol, hfst, tatsu, and other packages needed to use the ne
 
 In WSL Linux you do not use graphical applications, so use e.g. ``nano`` instead. Assuming that your shell is bash, the line you need to add is e.g. (where you should replace ``koskenni`` with your own Linux username)::
 
-  export PATH=$PATH:/home/koskenni/.local
+    export PATH=$PATH:/home/koskenni/.local
 
 If the modification of ``.bashrc``
