@@ -8,5 +8,5 @@ This wiki is not the documentation on the methods and using the twol tools.  The
 
 * [[Installing TWOL 0.8 on Windows 11 wsl 2]]
 * [[Installing TWOL 0.8 on Ubuntu 22.04]]
-* [[Installing early TWOL on Linux]]
+* [[Installing TWOL 0.7 on Linux]]
 * [[Using UNICODE]]
