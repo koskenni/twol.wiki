@@ -1,24 +1,32 @@
 1. It is assumed that you have a Ubuntu 22.04 Linux (WSL) installed on your mahine.
 
-2. You need Python 3 version 3.8 or later.  Ubuntu 22.04 has Python 3,10 by default.  You may check the version by starting ``python3`` - it prints the version.  If there is no Python3 available or its version is less than 3.8, then you need to install a suitable Python.
+2. You need Python 3 version 3.8 or later.  Ubuntu 22.04 has Python 3,10 by default and it is perfect.  You may check the version by starting ``python3`` - it prints the version.  If there is no Python3 available or its version is less than 3.8, then you need to install a suitable Python.
 
-3. You need pip3 in order to install Python packages.  You can check its presence by just typing ``pip3``.  If it is not present, then do::
+3. You need pip3 in order to install Python packages.  You can check its presence by just typing ``pip3``.  If it is not present, then::
 
     $ sudo apt-get update
     $ sudo apt install python3-pip
 
-4. Now you should be ready to::
+4. Now you should be ready to install the new two-level compiler::
 
     $ pip3 install --user twol
 
-This command installs twol, hfst, tatsu, and other packages needed to use the new two-level compiler.  The files are installed locally to your (Linux) home directory directory ``.local``.  In order to make the new commands easily accessible, you may need to update your ``.bashrc`` file.
+This command installs twol, hfst, tatsu, and other packages needed.  The files are installed locally to a subdirectory ``.local`` in your home directory.  In order to make the new commands accessible from the command line, you may need to update your ``.bashrc`` file.
 
-5. Updating the .bashrc file with a text editor such as ``gedit``.  The line you need to add is e.g. (where you should replace ``koskenni`` with your own Linux username)::
+5. Updating the .bashrc file can be done using a text editor such as ``gedit``.  The line you need to add to the end of ``.bashrc`` is e.g.::
 
     export PATH=$PATH:/home/koskenni/.local/bin
 
-Afrer modifying the ``.bashrc`` you have to restart the terminal in order to get the new ´´PATH´´ effective.  In the new terminal window, you may see that commands such as ``twol-table2words -h`` now work.
+(where you must replace ``koskenni`` with your own Linux username).  After modifying the ``.bashrc`` you have to restart the terminal in order to get the new ´´PATH´´ effective.  In the new terminal window, you ought to see that commands such as ``twol-table2words -h`` now work.
 
-The ``twol-comp`` can now compile rules into finite-state tranducers, but in order to do something useful with the rules, you will need the command line versions of the collections of the finite-state HFST tools.  You may install them simply by:
+6. The ``twol-comp`` can now compile rules into finite-state tranducers, but in order to do something useful with the rules, you will need the command line versions of the collections of the finite-state HFST tools.  It uses GNU Readline which can be installed e.g. by::
+
+    sudo apt-get install lib32readline libreadline-dev
+
+7. You may now install the command-line HFST tools simply by::
+
+    sudo apt install hfst
+
+
 
 
