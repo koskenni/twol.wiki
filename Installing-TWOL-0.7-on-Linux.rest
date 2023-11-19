@@ -1,12 +1,12 @@
-Installing the twol package
-===========================
+Installing an early TWOL package
+================================
 
-You need a package called ``twol`` and some basic software in order to get ``twol-comp`` and all other twol tools operational on your computer.
+This page describes the installing of an earlier version of the TWOL package which needs Python 3.6 and lacks some functionality of the more recent packages.  Normally, one ought to use more current versions of TWOL, e.g. 0.8.
 
 Python
 ------
 
-You definitely need a **Python 3** system. It often is already available on your computer.  If the command `python3` (on the command line prompt) starts a Python interpreter, then it is already there::
+You need a **Python 3.6** system. Later versions of Python probably don't work with TWOL 0.7.  The Python 3.6 might be available on your computer.  If the command `python3` (on the command line prompt) starts a Python interpreter, then it is already there::
 
      $ python3
      Python 3.6.8 (default, Oct  7 2019, 12:59:55) 
@@ -14,7 +14,7 @@ You definitely need a **Python 3** system. It often is already available on your
      Type "help", "copyright", "credits" or "license" for more information.
      >>> 
 
-You must check that the *version of the Python is at least 3.6*.  Otherwise you have to upgrade it.  If no Python interpreter starts, you may have to install a Python 3 system on your computer.  For installing or upgrading Python, see instructions in the net (e.g. by searching "installing python 3").  The instructions are different for each platform (Linux, Mac OS, Windows).
+You must check that the *version of the Python is 3.6*.  Otherwise you have to upgrade it.  If no Python interpreter starts, you may have to install a Python 3 system on your computer.  For installing or upgrading Python, see instructions in the net (e.g. by searching "installing python 3").  The instructions are different for each platform (Linux, Mac OS, Windows).
 
 Installing TWOL
 ---------------
@@ -62,7 +62,7 @@ Loading the **twol** package normally and automatically installs some other pack
 
    Here the option ``--user`` makes the installation to your home directory (i.e. ``.local`` sub-directory in Linux) so that you do not need any privileges for installing it.
 
-2. Note that the most recent version 5.5.0 of TatSu requires Python version 3.8. and it might not work with ``twol-comp`` on your system.  Therefore you should use an earlier version 4.4.0 of TatSU. You can test for their presence the same way you did for HFST.  At this point, you can install them using pip3::
+2. Note that the more recent versions of TatSu require Python version 3.8 or later. The later versions of TatSu might not work with ``twol-comp`` of earlier TWOLs.  Therefore you should use an earlier version 4.4.0 of TatSU with TWOL 0.7. You can test for their presence the same way you did for HFST.  At this point, you can install the correct version of TatSu using pip3::
 
       pip3 uninstall TatSu       #  if you have the newest version already installed
       pip3 install --user TatSu==4.4.0
