@@ -1,21 +1,35 @@
+Editing Installing TWOL version 0.8 on Windows 11 wsl 2
+=======================================================
 
-1. It is assumed that you have a Windows 11 machine with Windows Subsystem for Linux (WSL) installed with Ubuntu 22.04 Linux, and you are in the Windows Power Shell (PS) window and have started Linux by entering ``wsl`` in the PS window.
+It is assumed that you have a Windows 11 machine with Windows Subsystem for Linux (WSL) installed with Ubuntu 22.04 Linux, and you are in the Windows Power Shell (PS) window and have started Linux by entering ``wsl`` in the PS window.
 
-2. You need Python 3 version 3.8 or later.  You may check the version by starting ``python3`` - it prints the version.  If there is no Python3 available or its version is less than 3.8, then you need to install a suitable Python.
+Python
+======
 
-3. You need pip3 in order to install Python packages.  You can check its presence by just typing ``pip3``.  If it is not present, then do::
+You need Python 3 version 3.8 or later.  The Ubuntu that WSL uses, has already a suitable Python in it, thus Python and its version is usually not a problem.  You may check the version by starting ``python3`` - it prints the version.  If there was no Python3 available or its version is less than 3.8, then you need to install a suitable Python.
+
+pip3
+====
+
+You need pip3 in order to install Python packages which is not necessarily present in the system.  You can check its presence by just typing ``pip3``.  If it is not present, then do::
 
     $ sudo apt-get update
     $ sudo apt install python3-pip
 
-4. Now you should be ready to::
+Installing TWOL
+===============
+
+Now you should be ready to::
 
     $ pip3 install --user twol
 
-This command installs twol, hfst, tatsu, and other packages needed to use the new two-level compiler.  The files are installed locally to your (Linux) home directory directory ``.local``.  In order to make the new commands easily accessible, you may need to update your ``.bashrc`` file.
+This command installs twol, hfst, tatsu, and other packages needed to use the new two-level compiler.  The files are installed locally to your (Linux) home directory directory ``.local``.
 
-5. Updating the .bashrc file.  In WSL Linux you do not use graphical applications, so use e.g. ``nano`` instead. Assuming that your shell is bash, the line you need to add is e.g. (where you should replace ``koskenni`` with your own Linux username)::
+Modifying .bashrc
+=================
+
+In order to make the new commands of TWOL accessible, you may need to update your ``.bashrc`` file.  In WSL Linux you do not use graphical applications.  For updating the .bashrc file, use e.g. ``nano`` instead.  Assuming that your shell is bash, the line you need to add at the end of the file, is e.g. (where you should replace ``koskenni`` with your own Linux username)::
 
     export PATH=$PATH:/home/koskenni/.local
 
-If the modification of ``.bashrc``
+After modifying the ``.bashrc`` file, you must restart the command line in order the new commands to be accessible.
